@@ -14,8 +14,17 @@ Welcome to the rdfsummit4 wiki!
 
 ## Objectives
 
-To be written
+The objective of this meeting is to coordinate data integration efforts and to develop sustainable international collaboration in terms of
 
+* Data management (timely updates, modular subsets, hosting robust servers)
+* Data accessibility (providing effective APIs including REST, GraphQL, and SPARQL)
+* Data curation (quality control, maintaining links, data models, and semantic annotations)
+
+so that we can define technical/functional requirements and deliver what we tentatively call as the "middledata" (c.f. middleware). 
+
+The summit will be a valuable opportunity where database/application developers and researchers can exchange ideas for the future of integrated use of data. DBCLS has been developing the RDF portal, RDF-config, TogoID, TogoDX, and some other products, while there are several overlapping projects in data integration, such as InterMine, Monarch, Dipper, Biolink (LinkML) etc. where we can exchange ideas and consolidate efforts with a long-term international collaboration as (third-party) data integrators. In addition to them, providers of the top four largest RDF databases (UniProt, PubChem, PDB, and INSDC) will gather to improve the usability of integrated data, such as how to deal with these huge graphs, how to make them modular, how to maintain data updates and replication, what kind of refinement is required for improving data, what kind of access methods are needed, what kind of database systems will be ideal, what is missing so far etc.
+
+Also, the data infrastructure is generally under-evaluated but it is the fundamental layer of the data sciences and we still need to improve it by inventing new criteria and functionalities beyond the FAIR principles. We hope to provide something beyond the collection of data as a new essential system for data science in the basic biology and medical sciences. Lastly, it is also important to get funded through an international grant application so that our efforts can be sustainable.
 
 ### Schedule
 
@@ -44,8 +53,6 @@ Domestic:
 
 * Toshiaki Katayama (DBCLS)
 * Shuichi Kawashima (DBCLS)
-* Yuki Moriya (DBCLS) ?
-* Shuya Ikeda (DBCLS) ?
 *  :
 * Takatomo Fujisawa (DDBJ)
 * Mayumi Kamada (Kyoto University)
@@ -56,5 +63,4 @@ Domestic:
 ### Organizers
 
 * Toshiaki Katayama (DBCLS)
-
 
