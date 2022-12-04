@@ -41,11 +41,11 @@ Also, the data infrastructure is generally under-evaluated but it is the fundame
 
 International:
 
-* Gos Micklem (Cambridge) - InterMine
-* Jerven Bolleman (SIB) - UniProt RDF
-* Evan Bolton (NCBI) - PubChem RDF
+* Gos Micklem (University of Cambridge)
+* Jerven Bolleman (SIB)
+* Evan Bolton (NCBI)
 * Erick Antezana (Bayer)
-* TBC
+* Jose Labra (University of Oviedo)
 * TBC
 * TBC
 
