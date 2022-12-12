@@ -55,6 +55,7 @@ Domestic:
 * Shuichi Kawashima (DBCLS)
 *  :
 * Takatomo Fujisawa (DDBJ)
+* Masashi Yokochi (PDBj)
 * Soichi Ogishima (ToMMo)
 * Mayumi Kamada (Kyoto University)
 * Yoko Okabeppu (OKBP)
