@@ -55,6 +55,7 @@ Domestic:
 * Shuichi Kawashima (DBCLS)
 *  :
 * Yasunori Yamamoto (DBCLS)
+* Yuki Moriya (DBCLS)
 * Takatomo Fujisawa (DDBJ)
 * Masashi Yokochi (PDBj)
 * Soichi Ogishima (ToMMo)
