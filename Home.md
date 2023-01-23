@@ -9,8 +9,8 @@ Welcome to the rdfsummit4 wiki!
 
 ## Results
 
-* [Discussion notes](to be prepared)
-* [Wrap up slides](to be prepared)
+* [Discussion notes](https://docs.google.com/document/d/1EDCY_9G5PrTSV-B1vUErn_AVyou2i0RnXTj9K-jePy4/edit?usp=sharing)
+* [Wrap up slides](https://docs.google.com/presentation/d/1r0BsecpKLTM8Mu_UatAoZSSTrwq9COuu9W-UBgsIr7s/edit?usp=sharing)
 
 ## Objectives
 
