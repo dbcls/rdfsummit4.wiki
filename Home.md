@@ -46,14 +46,11 @@ International:
 * Evan Bolton (NCBI)
 * Erick Antezana (Bayer)
 * Jose Labra (University of Oviedo)
-* TBC
-* TBC
 
 Domestic:
 
 * Toshiaki Katayama (DBCLS)
 * Shuichi Kawashima (DBCLS)
-*  :
 * Tazro Ohta (DBCLS)
 * Yasunori Yamamoto (DBCLS)
 * Yuki Moriya (DBCLS)
@@ -63,7 +60,7 @@ Domestic:
 * Mayumi Kamada (Kyoto University)
 * Yoko Okabeppu (OKBP)
 * Daisuke Satoh (Kamonohashi)
-
+* Nishad Thalhath (RIKEN)
 
 ### Organizers
 
