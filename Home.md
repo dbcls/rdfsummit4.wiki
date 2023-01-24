@@ -63,7 +63,7 @@ Domestic:
 * Daisuke Satoh (Kamonohashi)
 * Nishad Thalhath (RIKEN)
 
-### Organizers
+### Organizer
 
 * Toshiaki Katayama (DBCLS)
 
