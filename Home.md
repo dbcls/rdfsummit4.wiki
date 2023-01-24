@@ -6,6 +6,7 @@ Welcome to the rdfsummit4 wiki!
 * Venue: Kyoto University (optionally, Osaka University)
 * Accommodation: [MACHI STAY Lemon](https://www.airbnb.jp/rooms/51357547) Kawaramachi Gojo (central Kyoto) or nearby hotels
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
+* Map: [RDF summit 4 map](https://www.google.com/maps/d/edit?mid=1Q7iPTmUJCpGCngF25PiFYHW29uCWojk&usp=sharing)
 
 ## Results
 
