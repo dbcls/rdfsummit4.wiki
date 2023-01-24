@@ -4,7 +4,7 @@ Welcome to the rdfsummit4 wiki!
 
 * Dates: January 25-31, 2023
 * Venue: Kyoto University (optionally, Osaka University)
-* Accommodation: [MACHI STAY Lemon](https://www.airbnb.jp/rooms/51357547) Kawaramachi Gojo (central Kyoto) or nearby hotels
+* Accommodation: [MACHI STAY Lemon](https://www.airbnb.jp/rooms/51357547) Kawaramachi Gojo (central Kyoto) or hotels nearby
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
 * Directions: [RDF summit 4 map](https://www.google.com/maps/d/edit?mid=1Q7iPTmUJCpGCngF25PiFYHW29uCWojk&usp=sharing)
 
