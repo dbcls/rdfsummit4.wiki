@@ -55,6 +55,7 @@ Domestic:
 * Tazro Ohta (DBCLS)
 * Yasunori Yamamoto (DBCLS)
 * Yuki Moriya (DBCLS)
+* Susumu Goto (DBCLS)
 * Takatomo Fujisawa (DDBJ)
 * Masashi Yokochi (PDBj)
 * Soichi Ogishima (ToMMo)
